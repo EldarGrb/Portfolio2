@@ -82,11 +82,9 @@ A team member loses time copying the same details into three places before real 
 
 That second category is where first automation usually pays back faster.
 
-One founder was spending 2+ hours every morning on repetitive inbox triage. We built an inbox assistant workflow for about $800, and that dropped to about 25 minutes.
+Inbox triage is a common one. If every morning starts with sorting the same kinds of messages, the whole day starts in a backlog.
 
-The important part was not just time saved.
-
-It was that the rest of the day stopped starting in a backlog.
+A workflow that sorts and drafts, with a person checking before anything goes out, takes that off the front of the day.
 
 ## Avoid the tasks that turn into babysitting jobs
 

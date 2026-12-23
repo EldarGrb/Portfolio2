@@ -172,7 +172,7 @@ function ContactPage({ currentPath, onContact }) {
               Read how projects are scoped
             </a>
             <a href="/insights/reduce-customer-support-costs-with-ai" className="contact-proof-link">
-              See an AI support example
+              Read about AI in support
             </a>
           </div>
         </section>

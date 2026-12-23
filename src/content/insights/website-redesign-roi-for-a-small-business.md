@@ -68,11 +68,9 @@ But when that happens every week, it stops being a cosmetic issue.
 
 It becomes operating cost.
 
-In support-heavy businesses, simple FAQ and auto-reply fixes can reduce tickets by 15-20%.
+Support teams see this clearly. When the FAQ answers the common question properly, fewer people have to write in and ask it.
 
-The point is not that every redesign does that.
-
-The point is that clarity has operating value.
+That clarity has operating value.
 
 The same logic applies on a website. If clearer pages or a cleaner path remove repeat explanation, weak-fit enquiries, or avoidable drop-off, that is economic return.
 

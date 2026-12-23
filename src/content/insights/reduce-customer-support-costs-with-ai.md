@@ -15,9 +15,9 @@ sidebarCtaTitle: Want a direct read on your support setup?
 sidebarCtaBody: We can review your current workflow and identify where AI can reduce cost without harming the customer experience.
 authorBio: Eldar builds websites, integrations, and AI automation for small businesses. He spent years in customer support before moving into development, which is why he has very little patience for support systems that look clever but frustrate actual users.
 introQuotes: ["Add a chatbot.","Automate your support.","Use AI to scale."]
-supportLevels: [{"title":"Level 1: Smart deflection","cost":"Nearly free. A few hours of setup.","summary":"Better help docs, better FAQ structure, and auto-replies that point people to useful answers.","audience":"Teams handling under 100 tickets a week with a lot of repeat questions.","note":"This is often the highest-leverage first step and can reduce ticket volume by 15-25% on its own."},{"title":"Level 2: AI-assisted responses","cost":"$50-300/month for tools, or a one-time custom build.","summary":"AI drafts replies for your support team, and a human reviews, edits, and sends them.","audience":"Teams handling 100-500 tickets a week that want faster response times without fully automating support.","note":"For most small businesses, this is the practical middle ground because the team stays in control."},{"title":"Level 3: Autonomous AI support","cost":"$500-3,000 to build, plus $100-500/month for maintenance.","summary":"AI handles common questions directly and hands off anything uncertain or complex.","audience":"Teams with higher support volume and a large share of repetitive tickets.","note":"This only works well when the setup is thoughtful and the knowledge behind it is solid."}]
+supportLevels: [{"title":"Level 1: Smart deflection","cost":"Mostly your own setup time.","summary":"Better help docs, better FAQ structure, and auto-replies that point people to useful answers.","audience":"Small teams that keep answering the same questions.","note":"Start here. It is the cheapest step, and the later levels depend on the same content."},{"title":"Level 2: AI-assisted responses","cost":"A monthly tool fee, or a one-time custom build.","summary":"AI drafts replies for your support team, and a human reviews, edits, and sends them.","audience":"Teams with a steady queue that want faster response times without fully automating support.","note":"For most small businesses, this is the practical middle ground because the team stays in control."},{"title":"Level 3: Autonomous AI support","cost":"A larger build, plus ongoing maintenance.","summary":"AI handles common questions directly and hands off anything uncertain or complex.","audience":"Teams with higher support volume and a large share of repetitive tickets.","note":"This only works well when the setup is thoughtful and the knowledge behind it is solid."}]
 rootCauseCards: [{"title":"The source material is weak","body":"If your help docs are outdated, incomplete, or hard to understand, your AI will reflect that."},{"title":"There is no clear escalation path","body":"The system needs a reliable way to say this should go to a person, instead of forcing answers to everything."},{"title":"Nobody is reviewing the output","body":"You need feedback loops that show what the AI is saying, where it is failing, and what customers still ask."},{"title":"The business treats it like a one-time setup","body":"Products, policies, and docs change, so the support system has to change with them."}]
-outcomeCards: [{"label":"Typical 3-person e-commerce support team","outcome":"AI handles around 55% of common tickets, which helps the business avoid hiring another person at roughly $3,500 per month."},{"label":"Typical SaaS company with 8 support reps","outcome":"AI-assisted replies cut average handle time by about 40%, which lets the team absorb a growth spike without adding headcount."},{"label":"Typical solo service business owner","outcome":"A simple chatbot plus better FAQ content can reduce support email time from about 2 hours a day to 25 minutes."}]
+outcomeCards: [{"label":"Repeat questions","outcome":"Common questions get answered by better docs, a clearer FAQ, or an assistant that uses them."},{"label":"Time per reply","outcome":"Your team starts from a draft and edits it, instead of writing the same answer from scratch."},{"label":"Handoffs","outcome":"Complex tickets reach the right person with the context attached, so the customer does not have to explain it twice."}]
 ---
 ## Problem Statement
 Most AI support advice sounds good until you're the one deciding what happens when the bot gets it wrong.
@@ -38,7 +38,7 @@ Before choosing a tool, export your last three months of support tickets and rea
 - refund or return requests that follow the same process every time
 - complex or messy issues that still need a human
 
-In a lot of businesses, 50-60% of support volume comes from repeatable questions. That is the part worth exploring first.
+Count how many tickets fall into the repeatable groups. That is the part worth exploring first, and the number will be yours instead of an industry average.
 
 If you skip this step and throw AI at your whole queue, you usually end up with a bot that handles easy questions poorly and makes hard questions worse.
 
@@ -68,13 +68,11 @@ That sequence is less exciting than "launch a chatbot this week," but it is usua
 ## Time and Error Savings Estimate
 I am not going to promise "replace your whole support team" numbers, because that is usually not how this works in smaller businesses.
 
-More realistic wins look like this:
+Here is where I would look for savings instead:
 
 [OUTCOME_CARDS]
 
-That is the real value in most cases.
-
-Not replacing humans. Not removing support entirely. Just reducing repetitive load so the team you already have can do better work.
+Measure each one before you change anything, then again a month later. The aim is less repetitive load, so the team you already have can do better work.
 
 ## FAQ
 ### Should every business add AI to support?

@@ -88,7 +88,7 @@ From the outside, it looks like the site is doing more.
 
 In practice, people are still chasing updates, repeating themselves, waiting for handoff, and wondering what happens next.
 
-I have seen the same pattern from the support side. In one company, roughly 35-40% of support volume came from one broken onboarding flow.
+I have seen the same pattern from the support side. People sign up, hit an unclear step in onboarding, and write in to ask what to do next.
 
 That was not really a website problem anymore. It was a broken path after the first decision had already been made.
 

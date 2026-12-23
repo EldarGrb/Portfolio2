@@ -82,7 +82,7 @@ function OutcomeList({ items }) {
   if (!items?.length) return null;
 
   return (
-    <ul className="insight-example-list" aria-label="Example support outcomes">
+    <ul className="insight-example-list" aria-label="Where support savings come from">
       {items.map((item) => (
         <li key={item.label}>
           <strong>{item.label}.</strong> {item.outcome}

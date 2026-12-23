@@ -51,7 +51,7 @@ The form is too long. The booking flow has too many steps. The button text says 
 
 This kind of friction looks small when you are building the site. It does not feel small when you are the person trying to solve something quickly.
 
-I have seen the same pattern in support and onboarding. In one company, roughly 35-40% of support volume came from one broken onboarding flow. One unclear path created a huge amount of unnecessary confusion.
+I have seen the same pattern in support and onboarding. One unclear step, and people keep writing in with the same question.
 
 Websites do the same thing. One weak step can quietly kill a big share of your leads.
 
@@ -65,7 +65,7 @@ Can you fix the thing that is bothering me?
 
 If the page leads with credentials, features, or broad benefits before naming the real problem, the visitor has to translate the page in their head. Most people will not do that work.
 
-This is one reason simple FAQ and auto-reply fixes can reduce tickets by 15-20%. When people get clear answers early, fewer of them stall, guess, or ask the same thing twice.
+A good FAQ works for the same reason. When people get clear answers early, fewer of them stall, guess, or ask the same thing twice.
 
 The same principle applies here. If the page answers the obvious questions early, people have fewer reasons to wait.
 
@@ -79,7 +79,7 @@ The form gets submitted, but nobody replies quickly. The enquiry lands in a mess
 
 So yes, the site got traffic. It may even have created interest. The business just was not set up to catch it properly.
 
-I have seen the same pattern with inbox work too. One founder was spending 2+ hours every morning dealing with repetitive email triage. We built an AI-supported inbox assistant for about $800, and that dropped to about 25 minutes. Different problem, same pattern: the obvious bottleneck was not the only bottleneck.
+I have seen the same pattern with inbox work too. The slow reply gets the blame, but the time went into sorting the messages before anyone could answer one.
 
 If leads are coming in but not turning into real conversations, do not stop your diagnosis at the page.
 

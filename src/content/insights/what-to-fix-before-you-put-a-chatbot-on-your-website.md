@@ -38,7 +38,7 @@ It often means the website is hiding answers people expected to find quickly.
 
 If those answers are vague, buried, or missing, the chatbot becomes a patch for a page that never did its job.
 
-This is the same reason simple FAQ and auto-reply fixes can reduce tickets by 15-20%. A lot of repeated questions are not difficult questions. They are early questions that should have been answered sooner.
+A clear FAQ or a useful auto-reply can handle many of these before chat is involved. A lot of repeated questions are not difficult questions. They are early questions that should have been answered sooner.
 
 ## Make the next step obvious without chat
 
@@ -48,7 +48,7 @@ Should they book a call? Fill out a form? Send an email? Wait for a reply?
 
 If the path is fuzzy, chat becomes the fallback.
 
-I have seen the same pattern from the support side. In one company, roughly 35-40% of support volume came from one broken onboarding flow. One messy path created confusion at scale.
+I have seen the same pattern from the support side. One messy step in onboarding, and the same confusion shows up in ticket after ticket.
 
 If the journey on your site is unclear, the chatbot will spend its time catching questions the page should have prevented.
 

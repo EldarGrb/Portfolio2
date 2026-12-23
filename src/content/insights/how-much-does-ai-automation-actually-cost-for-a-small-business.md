@@ -50,13 +50,11 @@ What exact task is eating time, creating delay, or causing repeat confusion ever
 
 Not every automation project is a huge build.
 
-One solo founder was spending 2+ hours every morning on repetitive inbox triage.
+Take inbox triage. If one person sorts the same kinds of messages every morning, an assistant that labels them and drafts replies for review is a contained job.
 
-We built an AI-supported inbox assistant for about $800, and that dropped the inbox work to about 25 minutes.
+Compare that with connecting a CRM, a booking tool, and a billing system. There are more rules to agree, more places to fail, and more to test.
 
-That is not a universal price point. It is one example of what can happen when the job is narrow, the workflow is clear, and one person owns it.
-
-That kind of project usually looks like this:
+A small, focused project usually looks like this:
 
 - one repetitive task
 - one clear owner

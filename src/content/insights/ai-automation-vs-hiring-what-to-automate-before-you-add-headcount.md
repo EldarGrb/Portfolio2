@@ -36,7 +36,7 @@ A lot of teams hire because support is noisy, admin never stops, or leads are sl
 
 Sometimes it is really a process problem wearing a job title.
 
-I have seen this from the support side. In one company, roughly 35-40% of support volume came from one broken onboarding flow.
+I have seen this from the support side. One broken step in onboarding, and the same question keeps landing in the queue.
 
 That is the kind of thing businesses often try to solve with more people.
 
@@ -58,9 +58,9 @@ Things like:
 
 This is where small businesses lose a lot of time without noticing.
 
-One founder was spending 2+ hours every morning on repetitive inbox triage. We built an AI-supported inbox assistant for about $800, and that dropped to about 25 minutes.
+Inbox triage is a good example. Someone opens the inbox, sorts the same kinds of messages, copies details across, and only then starts the real work.
 
-That does not mean every business needs the same fix. It does show what happens when repetitive admin stops eating the start of every day.
+That sorting can often be reduced with a small, focused automation, while a person still decides what gets sent.
 
 ## Keep the human work human
 
@@ -86,9 +86,9 @@ Hiring feels safer because it is familiar.
 
 But if the role mostly exists to patch repetitive work, the better question is what that drag is already costing you.
 
-Skipping one unnecessary hire can save roughly $3,500+/month.
+Put your own numbers on it. Count the hours that go into the repetitive part each week, then compare that with the full monthly cost of the role.
 
-That number is a useful benchmark, not a promise for every business. The point is to be careful about hiring to cover work that should have been reduced, routed better, or removed.
+Be careful about hiring to cover work that should have been reduced, routed better, or removed.
 
 A lot of businesses hire into noise. Then the new person spends their time surviving the mess instead of doing high-value work.
 

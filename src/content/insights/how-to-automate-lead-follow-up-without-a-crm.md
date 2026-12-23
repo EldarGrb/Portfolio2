@@ -62,9 +62,7 @@ In practice, the setup can stay very plain:
 
 That alone solves more than most people expect.
 
-I have seen a version of this with inbox work too. One founder was spending 2+ hours every morning on repetitive email triage. We built an AI-supported inbox assistant for about $800, and that dropped to about 25 minutes.
-
-Different workflow, same lesson: once everything lands in one messy place, speed starts to die.
+The same thing happens with a shared inbox. When enquiries, invoices, and support questions all land in one messy place, someone has to sort them before anyone can reply.
 
 ## Automate the first response, not the whole relationship
 

@@ -46,7 +46,7 @@ The booking flow feels heavier than it should.
 
 One weak path can make the whole site feel worse than it is.
 
-I have seen the same pattern in product onboarding. In one company, roughly 35-40% of support volume came from one broken onboarding flow.
+I have seen the same pattern in product onboarding. One unclear step can keep sending people to support with the same question.
 
 Websites can do the same thing. One bad path creates more doubt, more drop-off, and more repeated questions than the rest of the site combined.
 
@@ -62,7 +62,7 @@ That often looks like:
 - people keep asking questions the site should answer earlier
 - the enquiry or booking flow is doing the damage, not the site as a whole
 
-This is one reason simple FAQ and auto-reply fixes can reduce tickets by 15-20%.
+Sometimes a better FAQ and a useful auto-reply are most of the fix.
 
 A few missing answers can create a lot of unnecessary noise.
 
