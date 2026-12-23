@@ -20,8 +20,8 @@ const contactOptions = [
     summary: 'Best when lead follow-up, internal handoffs, or reporting still depend on repetitive manual work.',
     ctaLabel: 'Scope the workflow',
     ctaPlacement: 'contact_path_workflow',
-    supportingHref: '/insights/fix-slow-lead-follow-up-with-ai-chatbot-and-enrichment',
-    supportingLabel: 'Read a workflow example',
+    supportingHref: '/services/ai-workflows',
+    supportingLabel: 'See service fit',
   },
   {
     id: 'assistant-layer',
@@ -170,9 +170,6 @@ function ContactPage({ currentPath, onContact }) {
           <div className="contact-proof-links" aria-label="Helpful next steps">
             <a href="/about" className="contact-proof-link">
               Read how projects are scoped
-            </a>
-            <a href="/insights/fix-slow-lead-follow-up-with-ai-chatbot-and-enrichment" className="contact-proof-link">
-              See a lead-ops example
             </a>
             <a href="/insights/reduce-customer-support-costs-with-ai" className="contact-proof-link">
               See an AI support example

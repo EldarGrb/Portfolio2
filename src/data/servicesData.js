@@ -51,7 +51,7 @@ const serviceEntries = [
       },
     ],
     signal: 'Useful when the website looks finished but still does not pull its weight commercially.',
-    relatedInsights: ['fix-slow-lead-follow-up-with-ai-chatbot-and-enrichment'],
+    relatedInsights: [],
   },
   {
     slug: 'web-apps',
@@ -105,7 +105,7 @@ const serviceEntries = [
       },
     ],
     signal: 'Useful when daily work depends on too much memory, too many tabs, or too many repeated clarifications.',
-    relatedInsights: ['fix-slow-lead-follow-up-with-ai-chatbot-and-enrichment'],
+    relatedInsights: [],
   },
   {
     slug: 'ai-workflows',
@@ -115,8 +115,8 @@ const serviceEntries = [
     tags: ['Workflow automation', 'n8n', 'CRM handoffs', 'Internal operations'],
     visual: 'aiWorkflows',
     imageAlt: 'Service visual showing connected workflow steps, routed handoffs, and operational automation paths.',
-    supportingHref: '/insights/fix-slow-lead-follow-up-with-ai-chatbot-and-enrichment',
-    supportingLabel: 'Read a workflow example',
+    supportingHref: '/#process',
+    supportingLabel: 'See the project process',
     pageEyebrow: 'AI workflows',
     pageLabel: 'Automation systems',
     pageTitle: 'AI-enhanced workflows that reduce manual follow-up and keep work moving.',
@@ -159,7 +159,7 @@ const serviceEntries = [
       },
     ],
     signal: 'Useful when a business has already felt the pain of repetitive admin and knows that process speed is now a revenue issue.',
-    relatedInsights: ['fix-slow-lead-follow-up-with-ai-chatbot-and-enrichment', 'reduce-customer-support-costs-with-ai'],
+    relatedInsights: ['reduce-customer-support-costs-with-ai'],
   },
   {
     slug: 'voice-chat-assistants',
@@ -200,7 +200,7 @@ const serviceEntries = [
       'Launch with fallback paths so coverage improves without adding risk',
     ],
     signal: 'Useful when the business has enough inbound volume that first-response quality now affects speed, revenue, or service consistency.',
-    relatedInsights: ['reduce-customer-support-costs-with-ai', 'fix-slow-lead-follow-up-with-ai-chatbot-and-enrichment'],
+    relatedInsights: ['reduce-customer-support-costs-with-ai'],
   },
   {
     slug: 'performance-rebuilds',
